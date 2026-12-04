@@ -1,16 +1,6 @@
 # DevOps Learning Journey
 
-Your personal repository for tracking progress through the CoderCo DevOps curriculum.
-
-## Quick Start
-
-1. Click **"Use this template"** then **"Create a new repository"**
-2. Clone your new repo locally
-3. Start learning and commit your progress
-
-![UseTemplate](./images/UseTemplate.png)
-
-![CreateRepo](./images/Createrepo.png)
+My personal repository for tracking my progress through the CoderCo DevOps curriculum. Notes, Labs, Projects and interesting findings during my learning.
 
 ## Repository Structure
 
@@ -29,7 +19,7 @@ devops-learning/
 ```
 
 Each module contains:
-- **notes/** – Your personal notes and summaries
+- **notes/** – My personal notes and summaries
 - **labs/** – Completed lab exercises
 - **projects/** – Hands-on projects
 
@@ -37,7 +27,7 @@ Each module contains:
 
 | Module | Status | Notes | Labs | Projects |
 |--------|--------|-------|------|----------|
-| 01 - Linux | Not Started | 0/0 | 0/0 | 0/0 |
+| 01 - Linux | Completed | 0/0 | 0/0 | 0/0 |
 | 02 - Bash | Not Started | 0/0 | 0/0 | 0/0 |
 | 03 - Git | Not Started | 0/0 | 0/0 | 0/0 |
 | 04 - Networking | Not Started | 0/0 | 0/0 | 0/0 |
@@ -46,8 +36,6 @@ Each module contains:
 | 07 - Terraform | Not Started | 0/0 | 0/0 | 0/0 |
 | 08 - CI/CD | Not Started | 0/0 | 0/0 | 0/0 |
 | 09 - Kubernetes | Not Started | 0/0 | 0/0 | 0/0 |
-
-Update this table as you progress.
 
 ## How to Use This Repo
 
