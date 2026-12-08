@@ -98,7 +98,7 @@ README.txt  example.txt  example_folder2
  ~/example_folder   
 ```
 
-As you can see the 'find' command is very useful to search for files. In this case -type f and -type d is used to find files and directories respe
+As you can see the 'find' command is very useful to search for files. In this case -type f and -type d is used to find files and directories respectively.
 
 ## What I Learned
 
@@ -106,4 +106,4 @@ These commands form the foundation of working with Linux systems. They are parti
 
 ## Your Notes
 
-- 'cat' command is useful for inpsecting config files, reading scripts, settings or log files. One thing to note since cat is used primarily for file contents, it is better to use the 'less' or 'tail' command for larger files
+- 'cat' command is useful for inspecting config files, reading scripts, settings or log files. One thing to note since 'cat' is used primarily for file contents, it is better to use the 'less' or 'tail' command for larger files.
