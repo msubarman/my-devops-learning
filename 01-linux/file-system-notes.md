@@ -2,7 +2,7 @@
 
 My Top 5 Essential Linux Commands to navigate the file system, inspect files and troubleshoot systems.
 
-````markdown
+
 ## Command #1
 
 `ls` - the 'ls' command Lists directory contents
@@ -101,7 +101,6 @@ README.txt  example.txt  example_folder2
 ## What I Learned
 
 These commands form the foundation of working with Linux systems. They are particularly important for navigating, inspecting configuration files, troubleshooting, locating resources and managing system tasks.
-````
 
 ## Your Notes
 
