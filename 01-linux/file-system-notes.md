@@ -98,7 +98,7 @@ README.txt  example.txt  example_folder2
  ~/example_folder   
 ```
 
-As you can see the 'find' command is very useful to search for files. In this case -type f and -type d is used to find files and directories respectively.
+As you can see the 'find' command is very useful to search for files. In this case -type f and -type d is used to find files and directories respe
 
 ## What I Learned
 
