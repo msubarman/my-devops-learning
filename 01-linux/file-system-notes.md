@@ -98,6 +98,8 @@ README.txt  example.txt  example_folder2
  ~/example_folder   
 ```
 
+As you can see the 'find' command is very useful to search for files. In this case -type f and -type d is used to find files and directories respectively.
+
 ## What I Learned
 
 These commands form the foundation of working with Linux systems. They are particularly important for navigating, inspecting configuration files, troubleshooting, locating resources and managing system tasks.
