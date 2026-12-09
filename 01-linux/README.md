@@ -15,14 +15,15 @@ Linux is the foundation of DevOps. Most servers, containers, and cloud infrastru
 
 ```
 01-linux/
-├── notes/       # Notes from lessons
-└── projects/    # Hands-on projects
+├── notes                     # Notes from lessons
+├── overthewire-bandit/       # Notes from OvertheWire Bandit Wargame
+└── projects/                 # Hands-on projects
 ```
 
-## Suggested Projects
+## Projects
 
 - [✅] Create a system info script that displays OS, memory, disk usage
-- [ ] Set up a new user with specific permissions
+- [✅ ] Set up a new user with specific permissions
 - [ ] Write a log rotation script
 
 ## Resources

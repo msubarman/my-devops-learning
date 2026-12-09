@@ -1,0 +1,71 @@
+## Linux Project - Set up a new user with specific permissions
+
+Objective: Create a new Linux user, create a group and assign the user to that group. Create a directory and configure its permissions to that only authorised users can access it.
+
+| Item | Configuration |
+|---|---|
+| Username | `devopsuser` |
+| Group | `devopsgroup` |
+| Directory | `/opt/devopsdirectory` |
+| Owner | `devopsuser` |
+| Group ownership | `devopsgroup` |
+| Permissions | `770` |
+```bash
+#Create a new user
+sudo adduser devopsuser
+
+#Create a group
+sudo addgroup devopsgroup
+
+#Add user to group
+sudo usermod -aG devopsgroup devopsuser
+
+#Create a directory
+sudo mkdir /opt/devopsdirectory
+
+#Set ownership
+sudo chown devopsuser:devopgroup /opt/devopsdirectory
+
+#Set permissions for read,write and execute of owner and groups but not others
+sudo chmod 770 /opt/devopsdirectory
+```
+```bash
+❯ sudo adduser devopsuser
+New password:
+Retype new password:
+passwd: password updated successfully
+Changing the user information for devopsuser
+Enter the new value, or press ENTER for the default
+        Full Name []:
+        Room Number []:
+        Work Phone []:
+        Home Phone []:
+        Other []:
+Is the information correct? [Y/n] y
+❯ sudo addgroup devopsgroup
+❯ sudo usermod -aG devopsgroup devopsuser
+❯ id devopsuser
+uid=1001(devopsuser) gid=1001(devopsuser) groups=1001(devopsuser),100(users),1002(devopsgroup)
+❯ sudo mkdir /opt/devopsdirectory
+❯ sudo chown devopsuser:devopsgroup /opt/devopsdirectory
+❯ sudo chmod 770 /opt/devopsdirectory
+❯ ls -ld /opt/devopsdirectory
+drwxrwx--- 2 devopsuser devopsgroup 4096 Dec  9 13:06 /opt/devopsdirectory
+```
+## Command Reference
+
+| Command | Purpose |
+|---|---|
+| `sudo adduser username` | Create a new user |
+| `sudo addgroup groupname` | Create a new group |
+| `sudo usermod -aG groupname username` | Add a user to a supplementary group |
+| `id username` | Display user ID and group memberships |
+| `getent group groupname` | Check whether a group exists |
+| `getent passwd username` | Check whether a user exists |
+| `sudo mkdir /path` | Create a directory |
+| `sudo chown user:group /path` | Change directory ownership and group |
+| `sudo chmod 770 /path` | Set directory permissions |
+| `su username` | Switch to another user |
+| `whoami` | Display current username |
+| `sudo deluser --remove-home username` | Delete user and home directory |
+| `sudo delgroup groupname` | Delete a group |
