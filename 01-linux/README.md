@@ -21,7 +21,7 @@ Linux is the foundation of DevOps. Most servers, containers, and cloud infrastru
 
 ## Suggested Projects
 
-- [ ] Create a system info script that displays OS, memory, disk usage
+- [✅] Create a system info script that displays OS, memory, disk usage
 - [ ] Set up a new user with specific permissions
 - [ ] Write a log rotation script
 
