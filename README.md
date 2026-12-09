@@ -6,10 +6,9 @@ A collection of technical notes, hands-on labs, projects and challenges as I dev
 
 ## 👨‍💻 About Me
 
-- 🎓 I am a Mechanical & Mechatronics Engineer currently commissioning, installing and automating key production machinery. Currently developing my troubleshooting and problem-solving skills.
+- 🎓 I am a Mechanical & Mechatronics Engineer currently commissioning, installing and automating key production machinery.
 - 🚀 Transitioning into DevOps through the CoderCo curriculum, focusing on Linux, automation and cloud infrastructure.
-- 💡 Interested in combining engineering principles with modern cloud technologies and automation.
-- 🎯 Long-term goal: Progress into Cloud Engineering and eventually AI/ML Operations (MLOps)
+- 🎯 Long-term goal: Progress into DevOps Engineering and eventually AI/ML Operations (MLOps)
 
 ## 🛠️ Tech Stack & Learning Roadmap
 
@@ -46,7 +45,7 @@ Organised by learning module. Each module contains notes, and practical projects
 
 | Folder | Contents |
 |---|---|
-| [OverTheWire Bandit](01-linux/projects/overthewire-bandit/) | Completed Bandit Challenges: Levels 0 → 20 documented solutions |
+| [OverTheWire Bandit](01-linux/overthewire-bandit/) | Completed Bandit Challenges: Levels 0 → 20 documented solutions |
 | [Challenges](challenges/) | Additional practical exercises |
 
 | Folder | What's in it |
@@ -67,7 +66,7 @@ Organised by learning module. Each module contains notes, and practical projects
 | Phase 1 – Foundations | Status | Phase 2 – DevOps & Cloud | Status |
 |---|---|---|---|
 | Linux | ✅ Completed | Docker | ⚪ Not started |
-| Bash | ⚪ Not started | AWS | 🟡 In progress |
+| Bash | 🟡 In progress | AWS | 🟡 In progress |
 | Git | 🟡 In progress | Terraform | ⚪ Not started |
 | Networking | ⚪ Not started | CI/CD | ⚪ Not started |
 | | | Kubernetes | ⚪ Not started |
