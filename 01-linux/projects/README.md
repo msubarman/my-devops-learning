@@ -9,8 +9,7 @@ Each project should have:
 ```
 project-name/
 ├── README.md       # What it does, how to run it
-├── script.sh       # Your code (or main file)
-└── examples/       # Example outputs (optional)
+└── script.sh       # Your code (or main file)
 ```
 
 ## Your Projects
